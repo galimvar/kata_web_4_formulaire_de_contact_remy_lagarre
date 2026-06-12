@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Formulaire de contact</title>
+        <link  rel="stylesheet" href="kata_web_4_formulaire_de_contact.css">
+
+    </head>
+    <body>
+
+        <main>
+
+
+            <form>
+                <ul>
+                    <li>
+                        <label for="nom_utilisateur" >Utilisateur</label>
+                        <input type="text" id="nom_utilisateur" name="nom_utilisateur" required>
+                    </li>
+                    <li>
+                        <label for="mail">Adresse e-mail</label>
+                        <input type="text" id="mail" name="mail" required>
+                    </li>
+                    <li>
+                        <label for="phone">Téléphone</label>
+                        <input type="text" id="phone" name="phone" >
+                    </li>
+                    <li>
+                        <label for="motif">Votre message concerne :</label>
+                        <select name="motif" id="motif" required>
+                            <option value="">--Choisissez le motif de votre message--</option>
+                            <option value="weather">La météo</option>
+                            <option value="rpg">Le jeu de rôle</option>
+                            <option value="food">Votre repas du midi</option>
+                            <option value="junkfood">Votre fastfood du midi</option>
+                            <option value="nothing">Rien du tout</option>
+                        </select>
+                    </li>
+                    <li>
+                        <label for="message">Votre message</label>
+                        <textarea id="message" name="message" rows="10" cols="33" required></textarea>
+                    </li>                    
+                </ul>
+                <button type="button">Envoyer</button>
+            </form>
+
+        </main>
+
+    </body>
+</html>
